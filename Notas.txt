@@ -1,0 +1,3 @@
+Ejecutar en Terminal 
+
+python -m streamlit run "C:\Locacion\Socialize_your_knowledge.py"
